@@ -1,0 +1,125 @@
+** Drc report for second.kicad_pcb **
+** Created on 2025-08-15T15:09:18+0200 **
+
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: Footprint 'PinSocket_2x20_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.
+    Local override; warning
+    @(108.3700 mm, 74.7700 mm): Footprint J1
+
+** Found 28 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.4325 mm, 83.0000 mm): PTH pad 1 [GND] of R2
+    @(101.6200 mm, 79.7000 mm): PTH pad 1 [GND] of R1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.4325 mm, 83.0000 mm): PTH pad 1 [GND] of R2
+    @(102.4325 mm, 86.5000 mm): PTH pad 1 [GND] of R3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.4325 mm, 90.0000 mm): PTH pad 1 [GND] of R4
+    @(102.4325 mm, 86.5000 mm): PTH pad 1 [GND] of R3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.5000 mm, 85.5000 mm): PTH pad 1 [GND] of SW1
+    @(155.5000 mm, 90.5000 mm): PTH pad 2 [GND] of SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.0000 mm, 90.5000 mm): PTH pad 2 [GND] of SW1
+    @(143.0000 mm, 85.5000 mm): PTH pad 1 [GND] of SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.0100 mm, 72.2300 mm): PTH pad 34 [GND] of J1
+    @(143.9300 mm, 72.2300 mm): PTH pad 30 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.5300 mm, 74.7700 mm): PTH pad 9 [GND] of J1
+    @(123.6100 mm, 72.2300 mm): PTH pad 14 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.4500 mm, 72.2300 mm): PTH pad 6 [GND] of J1
+    @(118.5300 mm, 74.7700 mm): PTH pad 9 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.9300 mm, 72.2300 mm): PTH pad 30 [GND] of J1
+    @(138.8500 mm, 74.7700 mm): PTH pad 25 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131.2300 mm, 72.2300 mm): PTH pad 20 [GND] of J1
+    @(123.6100 mm, 72.2300 mm): PTH pad 14 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.6300 mm, 74.7700 mm): PTH pad 39 [GND] of J1
+    @(149.0100 mm, 72.2300 mm): PTH pad 34 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.8500 mm, 74.7700 mm): PTH pad 25 [GND] of J1
+    @(131.2300 mm, 72.2300 mm): PTH pad 20 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.4325 mm, 90.0000 mm): PTH pad 1 [GND] of R4
+    @(110.4325 mm, 94.5000 mm): PTH pad 1 [GND] of R5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.6300 mm, 74.7700 mm): PTH pad 39 [GND] of J1
+    @(155.5000 mm, 85.5000 mm): PTH pad 1 [GND] of SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.8500 mm, 74.7700 mm): PTH pad 25 [GND] of J1
+    @(143.0000 mm, 85.5000 mm): PTH pad 1 [GND] of SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.4500 mm, 72.2300 mm): PTH pad 6 [GND] of J1
+    @(101.6200 mm, 79.7000 mm): PTH pad 1 [GND] of R1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.9900 mm, 74.7700 mm): PTH pad 7 [/GPIO4/GPCLK0] of J1
+    @(123.0000 mm, 95.0000 mm): PTH pad 2 [/GPIO4/GPCLK0] of D1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.5400 mm, 81.5000 mm): PTH pad 2 [/GPIO23] of D2
+    @(126.1500 mm, 72.2300 mm): PTH pad 16 [/GPIO23] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.2650 mm, 95.0000 mm): PTH pad 2 [/GPIO26] of D5
+    @(154.0900 mm, 74.7700 mm): PTH pad 37 [/GPIO26] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 81.5000 mm): PTH pad 2 [/GPIO24] of D3
+    @(128.6900 mm, 72.2300 mm): PTH pad 18 [/GPIO24] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.7700 mm, 72.2300 mm): PTH pad 22 [/GPIO25] of J1
+    @(135.5000 mm, 81.5000 mm): PTH pad 2 [/GPIO25] of D4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.3700 mm, 72.2300 mm): PTH pad 2 [+5V] of J1
+    @(110.9100 mm, 72.2300 mm): PTH pad 4 [+5V] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.3700 mm, 74.7700 mm): PTH pad 1 [+3V3] of J1
+    @(128.6900 mm, 74.7700 mm): PTH pad 17 [+3V3] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.7000 mm, 79.7000 mm): PTH pad 2 [Net-(D1-K)] of R1
+    @(120.4600 mm, 95.0000 mm): PTH pad 1 [Net-(D1-K)] of D1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5125 mm, 83.0000 mm): PTH pad 2 [Net-(D2-K)] of R2
+    @(114.0000 mm, 81.5000 mm): PTH pad 1 [Net-(D2-K)] of D2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5125 mm, 86.5000 mm): PTH pad 2 [Net-(D3-K)] of R3
+    @(122.9600 mm, 81.5000 mm): PTH pad 1 [Net-(D3-K)] of D3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5125 mm, 90.0000 mm): PTH pad 2 [Net-(D4-K)] of R4
+    @(132.9600 mm, 81.5000 mm): PTH pad 1 [Net-(D4-K)] of D4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.5125 mm, 94.5000 mm): PTH pad 2 [Net-(D5-K)] of R5
+    @(131.7250 mm, 95.0000 mm): PTH pad 1 [Net-(D5-K)] of D5
+
+** Found 0 Footprint errors **
+
+** End of Report **
