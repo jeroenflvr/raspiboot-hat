@@ -2384,12 +2384,6 @@
 		(uuid "8174b4de-74b1-48db-ab8e-c8432251095b")
 	)
 	(junction
-		(at 153.67 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f422e28-f13f-4a06-9aa3-0935f9de689b")
-	)
-	(junction
 		(at 55.88 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2432,10 +2426,6 @@
 		(uuid "fd470e95-4861-44fe-b1e4-6d8a7c66e144")
 	)
 	(no_connect
-		(at 153.67 69.85)
-		(uuid "0c6471c5-0ebb-4801-b69c-1b6086b3ad15")
-	)
-	(no_connect
 		(at 31.75 68.58)
 		(uuid "15054dac-bc97-4dec-bb01-9adb2a8fa87a")
 	)
@@ -2446,10 +2436,6 @@
 	(no_connect
 		(at 31.75 55.88)
 		(uuid "29ff66b8-42f4-40b5-9fe1-9722ada5e650")
-	)
-	(no_connect
-		(at 31.75 60.96)
-		(uuid "2ef97ccd-da8e-4c68-ba81-8c482333b1ce")
 	)
 	(no_connect
 		(at 31.75 30.48)
@@ -2476,8 +2462,12 @@
 		(uuid "4e6775c1-edb0-4dc8-9dc3-ec184caaac9d")
 	)
 	(no_connect
-		(at 31.75 63.5)
-		(uuid "52901634-f1f5-4c20-afde-5a54456a69e8")
+		(at 31.75 43.18)
+		(uuid "51bc1394-f187-4f89-b7e3-aa93a98e3a07")
+	)
+	(no_connect
+		(at 31.75 60.96)
+		(uuid "527cb969-13a2-4c74-b426-c9406089724d")
 	)
 	(no_connect
 		(at 31.75 66.04)
@@ -2490,6 +2480,10 @@
 	(no_connect
 		(at 31.75 45.72)
 		(uuid "65412329-2342-4cf4-bd79-2e64998182d6")
+	)
+	(no_connect
+		(at 163.83 69.85)
+		(uuid "752d44c3-a273-4438-8fab-21dcd83df141")
 	)
 	(no_connect
 		(at 100.33 40.64)
@@ -2599,16 +2593,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 43.18) (xy 24.13 90.17)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "109f32d5-dd3a-448b-84f9-e72441d5dbf9")
-	)
-	(wire
-		(pts
 			(xy 88.9 101.6) (xy 109.22 101.6)
 		)
 		(stroke
@@ -2619,6 +2603,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 43.18) (xy 60.96 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "150668e3-51ec-4f2a-b3bf-39f270cce2ee")
+	)
+	(wire
+		(pts
 			(xy 76.2 63.5) (xy 76.2 68.58)
 		)
 		(stroke
@@ -2626,6 +2620,16 @@
 			(type solid)
 		)
 		(uuid "164f1958-8ee6-4c3d-9df0-03613712fa6f")
+	)
+	(wire
+		(pts
+			(xy 24.13 63.5) (xy 24.13 90.17)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "18f77bc0-b18b-413e-9d0f-f5eb23a4020e")
 	)
 	(wire
 		(pts
@@ -2769,16 +2773,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 63.5) (xy 60.96 63.5)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "3b2261b8-cc6a-4f24-9a9d-8411b13f362c")
-	)
-	(wire
-		(pts
 			(xy 82.55 124.46) (xy 134.62 124.46)
 		)
 		(stroke
@@ -2806,16 +2800,6 @@
 			(type solid)
 		)
 		(uuid "4c544204-3530-479b-b097-35aa046ba896")
-	)
-	(wire
-		(pts
-			(xy 24.13 43.18) (xy 60.96 43.18)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "4c64c58e-682f-49a9-9f56-619f14c99058")
 	)
 	(wire
 		(pts
@@ -3036,6 +3020,16 @@
 			(type solid)
 		)
 		(uuid "825ec672-c6b3-4524-894f-bfac8191e641")
+	)
+	(wire
+		(pts
+			(xy 24.13 63.5) (xy 60.96 63.5)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "82bad222-ac7e-4fe7-b75e-5f26b1391eb4")
 	)
 	(wire
 		(pts
@@ -3346,16 +3340,6 @@
 			(type solid)
 		)
 		(uuid "d185a8b5-8ff2-4807-b6e5-e1eb73e3faf5")
-	)
-	(wire
-		(pts
-			(xy 163.83 69.85) (xy 153.67 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d286ccb1-bf02-4d15-9556-d54d404c5c6f")
 	)
 	(wire
 		(pts
@@ -5032,7 +5016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH-12mm"
+		(property "Footprint" "Button_Switch_THT:SW_Push_2P1T_Toggle_CK_PVA1xxH1xxxxxxV2"
 			(at 158.75 64.77 0)
 			(effects
 				(font
